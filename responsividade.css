@@ -1,0 +1,51 @@
+@media (min-width: 980px) {
+    body{
+        display: flex;
+        flex-direction: column;
+        justify-self: center;
+    }
+    nav li{
+        display: block;
+        color: black;
+        list-style: none;
+    }
+    ul{
+        display: flex;
+        gap: 2rem;
+        padding-top: 0.5rem;
+    }
+
+    .bu2{
+        display: block;
+        border: 0.1rem solid #363c52;
+        border-radius: 3rem;
+        padding: 0 1.3rem 0 1.3rem;
+    }
+    .inicio img{
+        display: block;
+    }
+    .inicio{
+        display: flex;
+        padding-bottom: 3rem;
+    }
+    .meio3{
+        display: flex;
+    }
+    .foguete{
+        padding-top: 2rem;
+    }
+    .lam{
+        padding-top: 2rem;
+    }
+
+    footer{
+        display: flex;
+        gap: 4rem;
+        margin-bottom: 3rem;
+    }
+    .botaos{
+        display: flex;
+        gap: 1.2rem;
+    }
+
+}
